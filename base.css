@@ -1,0 +1,58 @@
+/*
+  Base compartida por el índice y por todos los días. Cada día la importa
+  desde su propio style.css. Cambiar algo aquí cambia todos los días.
+*/
+:root {
+  --fondo: #0b0d10;
+  --superficie: #12151b;
+  --borde: #232833;
+  --texto: #e6e8eb;
+  --texto-suave: #9aa3ad;
+  --acento: #c8ff4d;
+  --acento-oscuro: #9fd41f;
+  --radio: 12px;
+  --fuente: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: var(--fuente);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+code,
+kbd,
+pre {
+  font-family: var(--mono);
+}
+
+a {
+  color: var(--acento);
+}
+
+:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 3px;
+}
+
+/* Quien pidió menos movimiento en su sistema, recibe menos movimiento. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

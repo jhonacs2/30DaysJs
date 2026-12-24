@@ -1,0 +1,59 @@
+@import './base.css';
+
+.indice {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 4rem 1.25rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--acento);
+}
+
+h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2rem, 6vw, 3rem);
+  letter-spacing: -0.02em;
+}
+
+.ayuda,
+.vacio {
+  color: var(--texto-suave);
+}
+
+.lista {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.lista a {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  background: var(--superficie);
+  color: var(--texto);
+  text-decoration: none;
+  transition: border-color 0.15s, transform 0.15s;
+}
+
+.lista a:hover {
+  border-color: var(--acento);
+  transform: translateX(4px);
+}
+
+.numero {
+  font-family: var(--mono);
+  font-weight: 700;
+  color: var(--acento);
+}

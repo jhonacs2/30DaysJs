@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Día 01 · Pads de sonido</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="cabecera">
+        <p class="eyebrow">Día 01</p>
+        <h1>Pads de sonido</h1>
+        <p class="ayuda">
+          Presiona <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>J</kbd> <kbd>K</kbd>
+          <kbd>L</kbd> <kbd>Ñ</kbd> o haz click en un pad. En un teclado en inglés, la tecla de la
+          Ñ es <kbd>;</kbd>.
+        </p>
+      </header>
+
+      <p id="pantalla" class="pantalla" aria-live="polite">Toca algo</p>
+
+      <div class="pads">
+        <button class="pad" type="button" data-tecla="KeyA" data-nota="Do" data-frecuencia="261.63">
+          <kbd>A</kbd><span>Do</span>
+        </button>
+        <button class="pad" type="button" data-tecla="KeyS" data-nota="Re" data-frecuencia="293.66">
+          <kbd>S</kbd><span>Re</span>
+        </button>
+        <button class="pad" type="button" data-tecla="KeyD" data-nota="Mi" data-frecuencia="329.63">
+          <kbd>D</kbd><span>Mi</span>
+        </button>
+        <button class="pad" type="button" data-tecla="KeyF" data-nota="Fa" data-frecuencia="349.23">
+          <kbd>F</kbd><span>Fa</span>
+        </button>
+        <button class="pad" type="button" data-tecla="KeyJ" data-nota="Sol" data-frecuencia="392.00">
+          <kbd>J</kbd><span>Sol</span>
+        </button>
+        <button class="pad" type="button" data-tecla="KeyK" data-nota="La" data-frecuencia="440.00">
+          <kbd>K</kbd><span>La</span>
+        </button>
+        <button class="pad" type="button" data-tecla="KeyL" data-nota="Si" data-frecuencia="493.88">
+          <kbd>L</kbd><span>Si</span>
+        </button>
+        <button class="pad" type="button" data-tecla="Semicolon" data-nota="Do agudo" data-frecuencia="523.25">
+          <kbd>Ñ</kbd><span>Do</span>
+        </button>
+      </div>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
