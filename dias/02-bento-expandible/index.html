@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Día 02 · Bento expandible</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="cabecera">
+        <p class="eyebrow">Día 02</p>
+        <h1>Bento expandible</h1>
+        <p class="ayuda">
+          Haz click en un planeta para abrirlo. Con teclado: <kbd>Tab</kbd> para moverte,
+          <kbd>Enter</kbd> para abrir y <kbd>Esc</kbd> para cerrar.
+        </p>
+      </header>
+
+      <div class="bento">
+        <article class="panel panel--mercurio" data-col="1" data-fila="1">
+          <button class="panel__boton" type="button" aria-expanded="false" aria-controls="detalle-mercurio">
+            <span class="panel__nombre">Mercurio</span>
+            <span class="panel__dato">Año de 88 días</span>
+          </button>
+          <p class="panel__detalle" id="detalle-mercurio">
+            Casi sin atmósfera que guarde el calor: de día llega a 430 °C y de noche baja a
+            -180 °C.
+          </p>
+        </article>
+
+        <article class="panel panel--venus" data-col="2" data-fila="1">
+          <button class="panel__boton" type="button" aria-expanded="false" aria-controls="detalle-venus">
+            <span class="panel__nombre">Venus</span>
+            <span class="panel__dato">465 °C</span>
+          </button>
+          <p class="panel__detalle" id="detalle-venus">
+            Gira al revés y tan lento que su día (243 días terrestres) dura más que su año (225).
+          </p>
+        </article>
+
+        <article class="panel panel--tierra" data-col="3" data-fila="1">
+          <button class="panel__boton" type="button" aria-expanded="false" aria-controls="detalle-tierra">
+            <span class="panel__nombre">Tierra</span>
+            <span class="panel__dato">1 luna</span>
+          </button>
+          <p class="panel__detalle" id="detalle-tierra">
+            El único planeta conocido con agua líquida estable en la superficie. Y con gente
+            haciendo grillas bento.
+          </p>
+        </article>
+
+        <article class="panel panel--marte" data-col="1" data-fila="2">
+          <button class="panel__boton" type="button" aria-expanded="false" aria-controls="detalle-marte">
+            <span class="panel__nombre">Marte</span>
+            <span class="panel__dato">2 lunas</span>
+          </button>
+          <p class="panel__detalle" id="detalle-marte">
+            Tiene el Olympus Mons, un volcán de unos 22 km de alto: más del doble que el Everest.
+          </p>
+        </article>
+
+        <article class="panel panel--jupiter" data-col="2" data-fila="2">
+          <button class="panel__boton" type="button" aria-expanded="false" aria-controls="detalle-jupiter">
+            <span class="panel__nombre">Júpiter</span>
+            <span class="panel__dato">Día de 10 h</span>
+          </button>
+          <p class="panel__detalle" id="detalle-jupiter">
+            Su Gran Mancha Roja es una tormenta más ancha que la Tierra, activa desde hace siglos.
+          </p>
+        </article>
+
+        <article class="panel panel--saturno" data-col="3" data-fila="2">
+          <button class="panel__boton" type="button" aria-expanded="false" aria-controls="detalle-saturno">
+            <span class="panel__nombre">Saturno</span>
+            <span class="panel__dato">Año de 29 años</span>
+          </button>
+          <p class="panel__detalle" id="detalle-saturno">
+            Es tan poco denso que, en una bañera lo bastante grande, flotaría. Sus anillos son
+            hielo y roca.
+          </p>
+        </article>
+      </div>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
